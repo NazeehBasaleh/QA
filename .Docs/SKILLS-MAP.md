@@ -8,13 +8,13 @@
 
 | المهمة | المهارات المطلوبة | مجلدات المهارات (`.Skills/`) | مراجع التوثيق (`.Docs/`) |
 |---|---|---|---|
-| تصميم الواجهات | UI/UX Pro Max, Impeccable, Unslop | `.Skills/ui-ux-pro-max/`, `.Skills/impeccable/`, `.Skills/unslop/` | `.Docs/Web/UI-STANDARDS.md`, `.Docs/Web/UX-STANDARDS.md`, `.Docs/Web/DESIGN-SYSTEM.md`, `.Docs/Web/DESIGN-TOKENS.md`, `.Docs/Web/SCSS.md` (مرجع: `Web/UI-UX, Design-System`) |
-| برمجة الواجهات | Blazor, Clean Code | `.Skills/author-component/`, `.Skills/clean-code/` | `.Docs/Web/FEATURES.md`, `.Docs/Web/CODING-STANDARDS.md`, `.Docs/Web/COMPONENTS.md` (مرجع: `Web/Features, Coding-Standards`) |
-| بناء API | .NET, REST API | `.Skills/dotnet-webapi/`, `.Skills/dotnet-patterns/`, `.Skills/api-design/` | `.Docs/API/ARCHITECTURE.md`, `.Docs/API/CONTROLLERS.md`, `.Docs/API/MINIMAL-API.md`, `.Docs/API/API-CONVENTIONS.md` (مرجع: `API/Architecture, Controllers`) |
-| بناء الكيانات | .NET, Clean Code | `.Skills/dotnet-patterns/`, `.Skills/clean-code/` | `.Docs/Core/ENTITIES.md`, `.Docs/Core/BASE-ENTITIES.md`, `.Docs/Core/CODING-STANDARDS.md` (مرجع: `Core/Entities`) |
-| تصميم قاعدة البيانات | EF Core, Database Design | `.Skills/optimizing-ef-core-queries/`, `.Skills/database-schema-design/` | `.Docs/EF/RELATIONSHIPS.md`, `.Docs/EF/DATABASE-DESIGN.md`, `.Docs/EF/DB-CONTEXT.md`, `.Docs/EF/ENTITY-CONFIGURATION.md` (مرجع: `EF/Relationships, Database-Design`) |
-| مراجعة الكود | Code Review, Clean Code | `.Skills/code-review-and-quality/`, `.Skills/clean-code/` | `.Docs/CODE-REVIEW.md` وملفات `CODE-REVIEW.md` الخاصة بالطبقة (`API/`, `Core/`, `EF/`, `Web/`) |
-| الاختبارات | Testing | `.Skills/test-authoring/` | `.Docs/TESTING.md` وملفات `TESTING.md` الخاصة بالطبقة (`API/`, `Core/`, `EF/`, `Web/`) |
+| تصميم الواجهات | UI/UX Pro Max, Impeccable, Unslop | `.Skills/ui-ux-pro-max/`, `.Skills/impeccable/`, `.Skills/unslop/` | `.Docs/Web/UI-UX.md`, `.Docs/Web/DESIGN-SYSTEM.md`, `.Docs/Web/SCSS.md`, `.Docs/Web/UX-WRITING.md` |
+| برمجة الواجهات | Blazor, Clean Code | `.Skills/author-component/`, `.Skills/clean-code/` | `.Docs/Web/FEATURES.md`, `.Docs/Web/CODING-STANDARDS.md`, `.Docs/Web/COMPONENTS.md`, `.Docs/Web/STATE-MANAGEMENT.md` |
+| بناء API | .NET, REST API | `.Skills/dotnet-webapi/`, `.Skills/dotnet-patterns/`, `.Skills/api-design/` | `.Docs/API/ARCHITECTURE.md`, `.Docs/API/ENDPOINTS.md`, `.Docs/API/SERVICES.md`, `.Docs/API/VALIDATION-AND-RESPONSES.md` |
+| بناء الكيانات | .NET, Clean Code | `.Skills/dotnet-patterns/`, `.Skills/clean-code/` | `.Docs/Core/ENTITIES.md`, `.Docs/Core/DOMAIN-LOGIC.md`, `.Docs/Core/CODING-STANDARDS.md` |
+| تصميم قاعدة البيانات | EF Core, Database Design | `.Skills/optimizing-ef-core-queries/`, `.Skills/database-schema-design/` | `.Docs/EF/RELATIONSHIPS.md`, `.Docs/EF/DATABASE-DESIGN.md`, `.Docs/EF/DB-CONTEXT.md`, `.Docs/EF/MIGRATIONS-AND-SEEDING.md` |
+| مراجعة الكود | Code Review, Clean Code | `.Skills/code-review-and-quality/`, `.Skills/clean-code/` | `.Docs/CODE-REVIEW.md`, `.Docs/CODING-STANDARDS.md` |
+| الاختبارات | Testing | `.Skills/test-authoring/` | `.Docs/TESTING.md`, `.Docs/ACCEPTANCE-CRITERIA.md` |
 
 ## فهرس المهارات المثبتة ومصادرها الأصلية
 

@@ -12,10 +12,10 @@
 
 ## خريطة مختصرة للمهام
 
-- **تصميم الواجهات (UI/UX):** `.Skills/{ui-ux-pro-max,impeccable,unslop}/SKILL.md` ← `.Docs/Web/` (`UI-STANDARDS.md`, `UX-STANDARDS.md`, `DESIGN-SYSTEM.md`)
-- **برمجة الواجهات (Blazor):** `.Skills/{author-component,clean-code}/SKILL.md` ← `.Docs/Web/` (`FEATURES.md`, `CODING-STANDARDS.md`)
-- **بناء API:** `.Skills/{dotnet-webapi,dotnet-patterns,api-design}/SKILL.md` ← `.Docs/API/` (`ARCHITECTURE.md`, `CONTROLLERS.md`)
-- **بناء الكيانات (Core):** `.Skills/{dotnet-patterns,clean-code}/SKILL.md` ← `.Docs/Core/` (`ENTITIES.md`)
+- **تصميم الواجهات (UI/UX):** `.Skills/{ui-ux-pro-max,impeccable,unslop}/SKILL.md` ← `.Docs/Web/` (`UI-UX.md`, `DESIGN-SYSTEM.md`, `SCSS.md`)
+- **برمجة الواجهات (Blazor):** `.Skills/{author-component,clean-code}/SKILL.md` ← `.Docs/Web/` (`FEATURES.md`, `CODING-STANDARDS.md`, `COMPONENTS.md`)
+- **بناء API:** `.Skills/{dotnet-webapi,dotnet-patterns,api-design}/SKILL.md` ← `.Docs/API/` (`ARCHITECTURE.md`, `ENDPOINTS.md`)
+- **بناء الكيانات (Core):** `.Skills/{dotnet-patterns,clean-code}/SKILL.md` ← `.Docs/Core/` (`ENTITIES.md`, `DOMAIN-LOGIC.md`)
 - **قاعدة البيانات و EF Core:** `.Skills/{optimizing-ef-core-queries,database-schema-design}/SKILL.md` ← `.Docs/EF/` (`RELATIONSHIPS.md`, `DATABASE-DESIGN.md`)
 - **مراجعة الكود:** `.Skills/{code-review-and-quality,clean-code}/SKILL.md` ← `.Docs/CODE-REVIEW.md`
 - **الاختبارات:** `.Skills/test-authoring/SKILL.md` ← `.Docs/TESTING.md`
